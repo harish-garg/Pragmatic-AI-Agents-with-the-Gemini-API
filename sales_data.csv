@@ -1,0 +1,9 @@
+ProductID,ProductName,UnitsSold,Price
+101,WidgetA,50,10.00
+102,WidgetB,30,25.50
+103,WidgetC,100,5.75
+101,WidgetA,20,10.00
+104,WidgetD,75,15.00
+102,WidgetB,15,25.50
+103,WidgetC,200,5.75
+101,WidgetA,35,10.00

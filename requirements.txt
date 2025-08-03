@@ -1,0 +1,6 @@
+# To ensure these examples work correctly, please install these specific versions.
+# This file was generated on August 3, 2025.
+
+google-genai==1.0.0
+Pillow==10.0.0
+pandas==2.2.0
